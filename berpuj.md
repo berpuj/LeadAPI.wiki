@@ -25,7 +25,7 @@ Tělo: *json/application*
 Sekce nákup slouží k nákupu "leadů" směrem od affiliate partnera ke společnosti Berpujčku s.r.o.
 
 URL: **/application**  
-HTTP metoda: **
+HTTP metoda: **POST**
 
 **POST data**  
 * **amount** *(povinné, integer)* - Požadovaná částka žadatele. V rozsahu od 2 000 - 10 000,-Kč. Dochází k zaokrouhlování na nejbližší podobnou částku v případě, že konkrétní požadovaná není v nabídce. Bude-li překročena částka, bude automaticky nastavena částka 10 000,-Kč. Příklad: *Žadatel žádá o půjčku ve výši 3500,-Kč, ale tato částka není v nabídce společnosti, dojde k automatickému výběru částky 4 000,-Kč.*
@@ -50,4 +50,11 @@ HTTP metoda: **
 * **bank_code** *(povinné, numericint)* - Kód banky bankovního účtu žadatele.
 * **employer_name** *(povinné|nepovinné, string)* - Název zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
 * **employer_address** (povinné|nepovinné, string)* - Adresa zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
-* **employer_phone** *(povinné|nepovinné, string)* - Telefon do zaměstnání. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
+* **employer_phone** *(povinné|nepovinné, string)* - Telefon do zaměstnání. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***. 
+
+**Odpověď**  
+
+HTTP kód: **200**  
+Tělo: **application/json**
+* **id** - ID leadu
+* **state** - Aktuální stav, může nabývat jedné z hodnot: **PENDING**, **APPROVED**, **DENIED**, **ACTIVATED**.
