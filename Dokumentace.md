@@ -23,4 +23,19 @@ HTTP metoda: **
 * **birth_number** *(povinné, numericint)* - Validní rodné číslo žadatele. Rodné číslo kontrolujeme nejen z pohledu datového typu, ale také, zda splňuje veškeré pravidla pro rodné číslo, tzn. také dělitelnost aj. 
 * **email** *(povinné, string|email)* - Validní emailová adresa uživatele.
 * **monthly_income / income** *(povinné, integer)* - Měsíční finanční příjem žadatele.
-* **income_type** *(povinné, string)* - Typ příjmu. Může nabývat jedné z hodnot **['EMPLOYED', 'PART_TIME_EMPLOYMENT', 'SELF_EMPLOYED', 'PENSION', 'MATERNITY_LEAVE', 'BENEFITS', 'SAVINGS', 'STUDENT', 'UNEMPLOYED', 'OTHER']**.
+* **income_type** *(povinné, string)* - Typ příjmu. Může nabývat jedné z hodnot: ***EMPLOYED, PART_TIME_EMPLOYMENT, SELF_EMPLOYED, PENSION, MATERNITY_LEAVE, BENEFITS, SAVINGS, STUDENT, UNEMPLOYED, OTHER***.
+* **dependent_children / children** *(povinné, string)* - Počet vyživovacích povinností.
+* **distraint** *(povinné, boolean, tinyint)* - Na žadatele je vystavena aktivní exekuce.
+* **marital_status** *(povinné, string)* - Rodinný stav. Může nabývat jedné z hodnot: ***SINGLE, MARRIED, PARTNERSHIP, DIVORCED, WIDOWED, SEPARATED***.
+* **home_status** *(povinné, string)* - Typ bydlení. Může nabývat jedné z hodnot: ***HOME_OWNER, TENANT, DORMITORY, HOSTEL, MINISTRY, EMPLOYEE_BENEFIT, CO_OWNED***.
+* **identity_card_number** *(povinné, numericint)* - Číslo občanského průkazu.
+* **city** *(povinné, string)* - Název města trvalého bydliště žadatele.
+* **zip** *(povinné, numericint)* - PSČ trvalého bydliště žadatele.
+* **street** *(povinné, string)* - Název ulice trvalého bydliště žadatele.
+* **house_number** *(povinné, string)* - Číslo popisné trvalého bydliště žadatele.
+* **cell_phone** *(povinné, string)* - Telefonní číslo mobilu žadatele. Akceptuje formáty s mezinárodní předvolbou +/00 i bez.
+* **bank_account_number** *(povinné, numericint)* - Číslo bankovního účtu žadatele.
+* **bank_code** *(povinné, numericint)* - Kód banky bankovního účtu žadatele.
+* **employer_name** *(povinné|nepovinné, string)* - Název zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
+* **employer_address** (povinné|nepovinné, string)* - Adresa zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
+* **employer_phone** *(povinné|nepovinné, string)* - Telefon do zaměstnání. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
