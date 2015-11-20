@@ -1,0 +1,1 @@
+Kontaktní email: affiliate@berpucjku.cz
