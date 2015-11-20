@@ -15,5 +15,12 @@ Sekce nákup slouží k nákupu "leadů" směrem od affiliate partnera ke spole�
 URL: **/application**  
 HTTP metoda: **
 
-#####POST data
-* **amount** *(required, integer)* - Požadovaná částka žadatele. V rozsahu od 2 000 - 10 000,-Kč. Dochází k zaokrouhlování na nejbližší podobnou částku v případě, že konkrétní požadovaná není v nabídce. Bude-li překročena částka, bude automaticky nastavena částka 10 000,-Kč. Příklad: *Žadatel žádá o půjčku ve výši 3500,-Kč, ale tato částka není v nabídce společnosti, dojde k automatickému výběru částky 4 000,-Kč.*
+**POST data**  
+* **amount** *(povinné, integer)* - Požadovaná částka žadatele. V rozsahu od 2 000 - 10 000,-Kč. Dochází k zaokrouhlování na nejbližší podobnou částku v případě, že konkrétní požadovaná není v nabídce. Bude-li překročena částka, bude automaticky nastavena částka 10 000,-Kč. Příklad: *Žadatel žádá o půjčku ve výši 3500,-Kč, ale tato částka není v nabídce společnosti, dojde k automatickému výběru částky 4 000,-Kč.*
+* **period** *(povinné, integer)* - Doba výpůjčky. Může nabývat hodnot 20 a 30 dní. Nebude-li se shodovat doba požadované výpůjčky s nabídkou společnosti, dojde k automatickému výběru nejvyšší hodnoty, tzn. 30 dní.
+* **first_name / fname** *(povinné, string)* - Křestní jméno žadatele
+* **last_name / lname** *(povinné, string)* - Příjmení žadatele
+* **birth_number** *(povinné, numericint)* - Validní rodné číslo žadatele. Rodné číslo kontrolujeme nejen z pohledu datového typu, ale také, zda splňuje veškeré pravidla pro rodné číslo, tzn. také dělitelnost aj. 
+* **email** *(povinné, string|email)* - Validní emailová adresa uživatele.
+* **monthly_income / income** *(povinné, integer)* - Měsíční finanční příjem žadatele.
+* **income_type** *(povinné, string)* - Typ příjmu. Může nabývat jedné z hodnot **['EMPLOYED', 'PART_TIME_EMPLOYMENT', 'SELF_EMPLOYED', 'PENSION', 'MATERNITY_LEAVE', 'BENEFITS', 'SAVINGS', 'STUDENT', 'UNEMPLOYED', 'OTHER']**.
