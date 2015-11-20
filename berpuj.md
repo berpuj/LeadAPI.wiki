@@ -7,7 +7,19 @@ URL: http://backend.berpujcku.cz/affiliate
 API KEY: 
 
 ##Připojení k API a autorizace
-Autorizace probíhá formou API klíče, který musí být odesílán v hlavičce každého požadavku pod názvem **X-User-Access-Token**. Po úspěšném připojení obdržíte prázdnou odpověď s kódem **200**, případně chybovou odpověď s popisem, viz. sekce ..
+Autorizace probíhá formou API klíče, který musí být odesílán v hlavičce každého požadavku pod názvem **X-User-Access-Token**.  
+
+**Odpověď**  
+
+HTTP kód: **200**  
+Tělo: *prázdné*  
+
+HTTP kód: **401**  
+Tělo: *json/application*
+* **1001** - Přístupový klíč nebyl odeslán v hlavičce požadavku a nemohlo proběhnout ověření.  
+* **1002** - Účet se zaslaným přístupovým klíčem nebyl nalezen.
+* **1003** - Účet je zablokován. Pro více informací kontaktujte společnost Berpůjčku s.r.o.
+* **1004** - Vaše IP adresa není v seznamu povolených, kontaktujte prosím společnost Berpůjčku s.r.o.
 
 ##Nákup
 Sekce nákup slouží k nákupu "leadů" směrem od affiliate partnera ke společnosti Berpujčku s.r.o.
