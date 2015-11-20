@@ -7,4 +7,4 @@ URL: http://backend.berpujcku.cz/affiliate
 API KEY: 
 
 ##Připojení k API a autorizace
-Autorizace probíhá formou API klíče, který musí být odesílán v hlavičce každého požadavku pod názvem **X-User-Access-Token**.  
+Autorizace probíhá formou API klíče, který musí být odesílán v hlavičce každého požadavku pod názvem **X-User-Access-Token**. Po úspěšném připojení obdržíte prázdnou odpověď s kódem **200**, případně chybovou odpověď s popisem, viz. sekce ..
