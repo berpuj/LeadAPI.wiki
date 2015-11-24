@@ -1,4 +1,3 @@
-Navigace:  
 * [Registrace](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#registrace)
 * [Připojení k API a autorizace](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#p%C5%99ipojen%C3%AD-k-api-a-autorizace)
 * [Nový lead](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#nov%C3%BD-lead)
