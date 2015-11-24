@@ -1,3 +1,9 @@
+Navigace:  
+* [Registrace](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#registrace)
+* [Připojení k API a autorizace](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#p%C5%99ipojen%C3%AD-k-api-a-autorizace)
+* [Nový lead](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#nov%C3%BD-lead)
+* [Aktuální stav leadu](https://github.com/berpuj/LeadAPI/wiki/Dokumentace#aktu%C3%A1ln%C3%AD-stav-leadu)
+
 ##Registrace
 K připojení k API potřebujete mít založený účet u společnosti Berpůjčku s.r.o. a vygenerovaný přístupový klíč. 
 Pro tyto přístupové údaje nás kontaktujte na email: affiliate@berpujcku.cz
