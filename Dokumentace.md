@@ -50,6 +50,20 @@ HTTP metoda: **POST**
 * **employer_name** *(povinné|nepovinné, string)* - Název zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
 * **employer_address** (povinné|nepovinné, string)* - Adresa zaměstnavatele. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***.
 * **employer_phone** *(povinné|nepovinné, string)* - Telefon do zaměstnání. Povinné pro hodnoty ***income_type*** = ***employed*** | ***part_time_employment***. 
+* **education** ***(nepovinné, string)*** - Dosažené vzdělání žadatele. Může nabývat jedné z hodnot: ***PRIMARY***, ***SECONDARY_PROFESSIONAL***, ***SECONDARY_HIGH_SCHOOL***, ***UNIVERSITY_BACHELOR***, ***UNIVERSITY_MASTER***, ***UNIVERSITY_PHD***, ***OTHER***.
+* **gender** ***(nepovinné, string)*** - Pohlaví žadatele. Může nabývat jedné z hodnot: ***MAN***, ***FEMALE***.
+* **address_time** ***(nepovinné, integer)*** - Doba pobytu na aktuální adrese.
+* **district** ***(nepovinné, string)*** - Název městské části trvalého bydliště žadatele.
+* **phone** ***(nepovinné, string)*** - Druhé telefonní číslo žadatele. Akceptuje formáty s mezinárodní předvolbou +/00 i bez.
+* **contact_city** ***(nepovinné, string)*** - Název města kontaktní adresy žadatele.
+* **contact_district** ***(nepovinné, string)*** - Název městské části kontaktní adresy žadatele.
+* **contact_zip** ***(nepovinné, numericint)*** - PSČ kontaktní adresy žadatele.
+* **contact_street** ***(nepovinné, string)*** - Název ulice kontaktní adresy žadatele.
+* **contact_house_number** ***(nepovinné, string)*** - Číslo popisné ulice kontaktní adresy žadatele.
+* **bank_account_prefix** ***(nepovinné, numericint)*** - Předčíslí bankovního účtu žadatele.
+* **job** ***(nepovinné, string)*** - Pracovní pozice žadatele nebo obor podnikání.
+* **return_url** ***(nepovinné, url)*** - URL, která bude zavolána po schválení/zamítnutí půjčky a je tedy alternativou k metodě pro manuální ověření stavu.
+* **affil_data** ***(nepovinné, string)*** - Pole pro vaše data. Pokud se v dokumentaci nenachází pole, které vyžadujete při zpětném odkupu leadu, toto je prostor určený právě těmto datům. Doporučením je posílat jako application/json řetězec, při dodržení bude následně při odkupu leadu tento řetězec v odpovědi serveru přeložen do podoby "klíč -> hodnota", nebude-li kolidovat klíč s některým klíčem, který se nachází v dokumentaci.
 
 **Odpověď**  
 
