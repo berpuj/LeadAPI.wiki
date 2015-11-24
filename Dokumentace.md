@@ -114,4 +114,19 @@ Tělo: **application/json**, klíč **errors**
 * **1601** *(field = employer_name)* - Název zaměstnavatele musí být vyplněn.
 * **1602** *(field = employer_phone)* - Telefonní číslo do zaměstnání musí být vyplněno a musí být validní ve formátu +420 123 456 789 nebo 00420 123 456 789 nebo 123 456 789. Na mezerách nezáleží.
 * **1603** *(field = employer_address)* - Adresa zaměstnavatele musí být vyplněna.
-* **1604** *(field = job)* - Je-li uvedena vykonávaná pozice nebo obor podnikání, musí být řetězec.
+* **1604** *(field = job)* - Je-li uvedena vykonávaná pozice nebo obor podnikání, musí být řetězec.  
+
+##Aktuální stav leadu
+
+URL: **/application/{id}**  
+HTTP metoda: **GET**
+
+**Odpověď**  
+
+HTTP kód: **200**  
+Tělo: **application/json**  
+* **state** - Aktuální stav, může nabývat jedné z hodnot: **PENDING**, **APPROVED**, **DENIED**, **ACTIVATED**.
+
+HTTP kód: **404**  
+Tělo: **prázdné**  
+* Lead dle zadaného ID nebyl nalezen
