@@ -21,8 +21,7 @@ Tělo: *json/application*
 * **1003** - Účet je zablokován. Pro více informací kontaktujte společnost Berpůjčku s.r.o.
 * **1004** - Vaše IP adresa není v seznamu povolených, kontaktujte prosím společnost Berpůjčku s.r.o.
 
-##Nákup
-Sekce nákup slouží k nákupu "leadů" směrem od affiliate partnera ke společnosti Berpujčku s.r.o.
+##Nový lead
 
 URL: **/application**  
 HTTP metoda: **POST**
