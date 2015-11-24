@@ -70,4 +70,48 @@ HTTP metoda: **POST**
 HTTP kód: **200**  
 Tělo: **application/json**
 * **id** - ID leadu
-* **state** - Aktuální stav, může nabývat jedné z hodnot: **PENDING**, **APPROVED**, **DENIED**, **ACTIVATED**.
+* **state** - Aktuální stav, může nabývat jedné z hodnot: **PENDING**, **APPROVED**, **DENIED**, **ACTIVATED**.  
+
+HTTP kód: **400**  
+Tělo: **application/json**, klíč **errors**
+* **1101** *(field = amount/requested_amount)* - Požadovaná částka musí být celé a nenulové číslo.
+* **1102** *(field = period)* - Doba půjčky musí být celé a nenulové číslo.
+* **1301** *(field = first_name/fname)* - Křestní jméno žadatele musí být vyplněno.
+* **1302** *(field = last_name/lname)* - Příjmení žadatele musí být vyplněno.
+* **1303** *(field = birth_number)* - Rodné číslo žadatele musí být vyplněno a musí být validní, tzn. smí obsahovat pouze numerické znaky a splňovat i dělitelnost dle pravidel pro rodná čísla.
+* **1304** *(field = email)* - Email žadatele musí být vyplněn a musí být validní emailová adresa.
+* **1305** *(field = monthly_income/income)* - Příjem musí být celé číslo.
+* **1306** *(field = dependent_children)* - Musí být celé číslo.
+* **1307** *(field = distraint)* - Exekuční nález musí být logická hodnota true/false nebo 1/0.
+* **1308** *(field = income_type)* - Typ příjmu musí být vyplněn.
+* **1309** *(field = marital_status)* - Rodinný stav musí být vyplněn.
+* **1310** *(field = home_status)* - Typ bydlení musí být vyplněn.
+* **1311** *(field = address_time)* - Je-li uvedena doba pobytu na uvedené adrese, musí být celé číslo. 
+* **1312** *(field = identity_card_number)* - Číslo OP musí být vyplněno a smí obsahovat pouze numerické znaky.
+* **1350** *(field = education)* - Dosažené vzdělání musí být jedna z hodnot, viz. sekce POST FIELDS.
+* **1351** *(field = income_type)* - Typ příjmu musí být jedna z hodnot, viz. sekce POST FIELDS.
+* **1352** *(field = marital_status)* - Rodinný stav musí být jedna z hodnot, viz. sekce POST FIELDS.
+* **1353** *(field = home_status)* - Typ bydlení musí být jedna z hodnot, viz. sekce POST FIELDS.
+* **1354** *(field = gender)* - Pohlaví musí být jedna z hodnot, viz. sekce POST FIELDS.
+* **1355** *(field = birth_number)* - Rodné číslo žadatele musí být validní. Ze zaslaného rodného čísla není možné získat validní datum narození a nesplňuje tak všechny podmínky.
+* **1356** *(field = birth_number)* - Věk žadatele je mimo povolený rozsah (20 - 66 let).
+* **1401** *(field = email)* - Email žadatele musí být vyplněn a musí být validní emailová adresa.
+* **1402** *(field = cell_phone)* - Telefonní číslo na mobil musí být vyplněno a musí být validní ve formátu +420 123 456 789 nebo 00420 123 456 789 nebo 123 456 789. Na mezerách nezáleží.
+* **1403** *(field = phone)* - Je-li uvedeno druhé telefonní číslo, musí být validní ve formátu +420 123 456 789 nebo 00420 123 456 789 nebo 123 456 789. Na mezerách nezáleží.
+* **1404** *(field = contact_city)* - Je-li uvedeno město u konktaktní adresy, musí být řetězec.
+* **1405** *(field = contact_district)* - Je-li uvedena městská část u kontaktní adresy, musí být řetězec.
+* **1406** *(field = contact_zip)* - Je-li uvedeno PSČ u kontaktní adresy, musí být validní.
+* **1407** *(field = contact_street)* - Je-li uvedena ulice u kontaktní adresy, musí být řetězec.
+* **1408** *(field = contact_house_number)* - Je-li uvedeno číslo popisné u kontaktní adresy, musí být řetězec.
+* **1409** *(field = bank_account_number)* - Číslo bankovního účtu musí být vyplněno a musí být validní, tzn. smí obsahovat pouze numerické znaky.
+* **1410** *(field = bank_code)* - Kód banky musí být vyplněn a musí skutečně existovat.
+* **1411** *(field = bank_account_prefix)* - Je-li uvedeno předčíslí bankovního účtu, musí být validní, tzn. smí obsahovat pouze numerické znaky.
+* **1501** *(field = city)* - Město trvalého bydliště žadatele musí být vyplněno.
+* **1502** *(field = district)* - Je-li uvedena městská část u trvalého bydliště žadatele, musí být řetězec.
+* **1503** *(field = zip)* - PSČ trvalého bydliště žadatele musí být vyplněno a musí být validní, tzn. smí obsahovat pouze numerické znaky.
+* **1504** *(field = street)* - Ulice trvalého bydliště žadatele musí být vyplněna.
+* **1505** *(field = house_number)* - Číslo popisné trvalého bydliště žadatele musí být vyplněno.
+* **1601** *(field = employer_name)* - Název zaměstnavatele musí být vyplněn.
+* **1602** *(field = employer_phone)* - Telefonní číslo do zaměstnání musí být vyplněno a musí být validní ve formátu +420 123 456 789 nebo 00420 123 456 789 nebo 123 456 789. Na mezerách nezáleží.
+* **1603** *(field = employer_address)* - Adresa zaměstnavatele musí být vyplněna.
+* **1604** *(field = job)* - Je-li uvedena vykonávaná pozice nebo obor podnikání, musí být řetězec.
