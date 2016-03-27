@@ -69,7 +69,7 @@ HTTP metoda: **POST**
 * **job** *(nepovinné, string)* - Pracovní pozice žadatele nebo obor podnikání.
 * **return_url** *(nepovinné, url)* - URL, která bude zavolána po schválení/zamítnutí půjčky a je tedy alternativou k metodě pro manuální ověření stavu.
 * **affil_data** *(nepovinné, string)* - Pole pro vaše data. Pokud se v dokumentaci nenachází pole, které vyžadujete při zpětném odkupu leadu, toto je prostor určený právě těmto datům. Doporučením je posílat jako application/json řetězec, při dodržení bude následně při odkupu leadu tento řetězec v odpovědi serveru přeložen do podoby "klíč -> hodnota", nebude-li kolidovat klíč s některým klíčem, který se nachází v dokumentaci.
-* **test** *(nepovinné, boolean, tinyint)* - Nastavením hodnoty ***true | 1*** odešlete pouze testovací "lead" bez ohledu na produkční/vývojový režim. Vhodné pro testovací účely nebo při využití automatických testů. 
+* **test** *(nepovinné, boolean, tinyint)* - Nastavením hodnoty ***true*** | ***1*** odešlete pouze testovací "lead" bez ohledu na produkční/vývojový režim. Vhodné pro testovací účely nebo při využití automatických testů. 
 
 **Odpověď**  
 
